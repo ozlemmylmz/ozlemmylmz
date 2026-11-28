@@ -1,18 +1,24 @@
 # Merhaba, ben Özlem 👋
 
-**Frontend Developer** · 📍 İstanbul
+**Yazılım Uzmanı · Full Stack Developer** · 📍 İstanbul
 
-Web arayüzleri geliştiriyorum. C# tarafında da çalışmalarım var.
+React, Next.js, Angular ve .NET Core ile web uygulamaları geliştiriyorum. 4 yılı aşkın süredir yazılım geliştiriyorum. RESTful API entegrasyonları, Clean Code ve SOLID odağımda. Yapay zeka destekli geliştirme araçlarını da iş akışımda kullanıyorum.
 
 ## 🛠️ Teknolojiler
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
+**Frontend:** React · Next.js · Angular · TypeScript · JavaScript · HTML5 · CSS3 · SASS
 
-## 🚧 Projelerim
-Projelerimi düzenliyorum, yakında burada olacaklar.
+**Backend:** C# · .NET Core · ASP.NET Core Web API · Entity Framework Core · LINQ
+
+**Veritabanı:** MSSQL · Redis · MongoDB · Cosmos DB
+
+**Araçlar:** Git · GitHub · Azure DevOps · Postman · Swagger
+
+## 💼 Deneyim
+- **Yazılım Uzmanı**, VBT Yazılım A.Ş. (Mart 2025 – devam ediyor): Angular ve .NET Core ile uçtan uca geliştirme
+- **Yazılım Uzmanı**, Stoneity Software Inc. (Mayıs 2022 – Mart 2025): React, Next.js, TypeScript ve .NET ile geliştirme
+
+## 🎓 Eğitim
+Fırat Üniversitesi · Yazılım Mühendisliği (2017–2021)
 
 ## 📫 Bana ulaş
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ozlem-ylmaz/)
